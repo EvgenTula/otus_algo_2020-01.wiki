@@ -1,0 +1,1 @@
+Welcome to the otus_algo_2020-01 wiki!
